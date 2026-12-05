@@ -1,0 +1,639 @@
+#usda 1.0
+
+over "S10_Piper" (
+    delete apiSchemas = ["PhysicsArticulationRootAPI"]
+)
+{
+    def Xform "Links"
+    {
+        double3 xformOp:translate:groundPlacement = (0, 0, 0.44727170116972126)
+        token[] xformOpOrder = ["xformOp:translate:groundPlacement"]
+
+        over "base_link" (
+            prepend apiSchemas = ["PhysicsArticulationRootAPI", "PhysicsFilteredPairsAPI"]
+        )
+        {
+            rel physics:filteredPairs = [
+                </S10_Piper/Links/fl_hipx>,
+                </S10_Piper/Links/fr_hipx>,
+                </S10_Piper/Links/hl_hipx>,
+                </S10_Piper/Links/hr_hipx>,
+                </S10_Piper/Links/piper_base_link>,
+            ]
+        }
+
+        over "fl_hipx" (
+            prepend apiSchemas = ["PhysicsFilteredPairsAPI"]
+        )
+        {
+            rel physics:filteredPairs = </S10_Piper/Links/fl_hipy>
+            quatd xformOp:orient = (0.999200106660978, -0.039989334186634154, 0, -8.879415910686229e-18)
+            double3 xformOp:translate = (0.22769999504089355, 0.05739999935030937, 0)
+        }
+
+        over "fl_hipy" (
+            prepend apiSchemas = ["PhysicsFilteredPairsAPI"]
+        )
+        {
+            rel physics:filteredPairs = </S10_Piper/Links/fl_knee>
+            quatd xformOp:orient = (0.9740143757557809, -0.0389813673107416, 0.22292790083878283, -0.008921874874450548)
+            double3 xformOp:translate = (0.22769999504089355, 0.1350508521881038, -0.00622535465352995)
+        }
+
+        over "fl_knee" (
+            prepend apiSchemas = ["PhysicsFilteredPairsAPI"]
+        )
+        {
+            rel physics:filteredPairs = </S10_Piper/Links/fl_wheel>
+            quatd xformOp:orient = (0.9740143757557809, -0.03898136731074161, -0.2229279008387828, 0.00892187487445053)
+            double3 xformOp:translate = (0.14940619578975617, 0.12209823984182361, -0.1677874585243025)
+        }
+
+        over "fr_hipx" (
+            prepend apiSchemas = ["PhysicsFilteredPairsAPI"]
+        )
+        {
+            rel physics:filteredPairs = </S10_Piper/Links/fr_hipy>
+            quatd xformOp:orient = (0.999200106660978, 0.039989334186634154, 0, 8.879415910686229e-18)
+            double3 xformOp:translate = (0.22769999504089355, -0.05739999935030937, 0)
+        }
+
+        over "fr_hipy" (
+            prepend apiSchemas = ["PhysicsFilteredPairsAPI"]
+        )
+        {
+            rel physics:filteredPairs = </S10_Piper/Links/fr_knee>
+            quatd xformOp:orient = (0.9740143757557809, 0.03898136731074161, 0.22292790083878283, 0.008921874874450645)
+            double3 xformOp:translate = (0.22769999504089355, -0.1350508521881038, -0.00622535465352995)
+        }
+
+        over "fr_knee" (
+            prepend apiSchemas = ["PhysicsFilteredPairsAPI"]
+        )
+        {
+            rel physics:filteredPairs = </S10_Piper/Links/fr_wheel>
+            quatd xformOp:orient = (0.9740143757557809, 0.03898136731074161, -0.2229279008387828, -0.008921874874450628)
+            double3 xformOp:translate = (0.14940619578975617, -0.12209823984182362, -0.1677874585243025)
+        }
+
+        over "hl_hipx" (
+            prepend apiSchemas = ["PhysicsFilteredPairsAPI"]
+        )
+        {
+            rel physics:filteredPairs = </S10_Piper/Links/hl_hipy>
+            quatd xformOp:orient = (0.999200106660978, -0.039989334186634154, 0, -8.879415910686229e-18)
+            double3 xformOp:translate = (-0.22769999504089355, 0.05739999935030937, 0)
+        }
+
+        over "hl_hipy" (
+            prepend apiSchemas = ["PhysicsFilteredPairsAPI"]
+        )
+        {
+            rel physics:filteredPairs = </S10_Piper/Links/hl_knee>
+            quatd xformOp:orient = (0.9740143757557809, -0.03898136731074161, -0.22292790083878283, 0.008921874874450533)
+            double3 xformOp:translate = (-0.22769999504089355, 0.1350508521881038, -0.00622535465352995)
+        }
+
+        over "hl_knee" (
+            prepend apiSchemas = ["PhysicsFilteredPairsAPI"]
+        )
+        {
+            rel physics:filteredPairs = </S10_Piper/Links/hl_wheel>
+            quatd xformOp:orient = (0.9740143757557809, -0.0389813673107416, 0.2229279008387828, -0.008921874874450546)
+            double3 xformOp:translate = (-0.14940619578975617, 0.12209823984182361, -0.1677874585243025)
+        }
+
+        over "hr_hipx" (
+            prepend apiSchemas = ["PhysicsFilteredPairsAPI"]
+        )
+        {
+            rel physics:filteredPairs = </S10_Piper/Links/hr_hipy>
+            quatd xformOp:orient = (0.999200106660978, 0.039989334186634154, 0, 8.879415910686229e-18)
+            double3 xformOp:translate = (-0.22769999504089355, -0.05739999935030937, 0)
+        }
+
+        over "hr_hipy" (
+            prepend apiSchemas = ["PhysicsFilteredPairsAPI"]
+        )
+        {
+            rel physics:filteredPairs = </S10_Piper/Links/hr_knee>
+            quatd xformOp:orient = (0.9740143757557809, 0.03898136731074161, -0.22292790083878283, -0.00892187487445063)
+            double3 xformOp:translate = (-0.22769999504089355, -0.1350508521881038, -0.00622535465352995)
+        }
+
+        over "hr_knee" (
+            prepend apiSchemas = ["PhysicsFilteredPairsAPI"]
+        )
+        {
+            rel physics:filteredPairs = </S10_Piper/Links/hr_wheel>
+            quatd xformOp:orient = (0.9740143757557809, 0.03898136731074161, 0.2229279008387828, 0.008921874874450644)
+            double3 xformOp:translate = (-0.14940619578975617, -0.12209823984182361, -0.1677874585243025)
+        }
+
+        over "piper_base_link" (
+            prepend apiSchemas = ["PhysicsFilteredPairsAPI"]
+        )
+        {
+            rel physics:filteredPairs = </S10_Piper/Links/link1>
+            double3 xformOp:translate = (0.04500000178813934, 0, 0.06761600077152252)
+        }
+
+        over "link1" (
+            prepend apiSchemas = ["PhysicsFilteredPairsAPI"]
+        )
+        {
+            rel physics:filteredPairs = </S10_Piper/Links/link2>
+            double3 xformOp:translate = (0.04500000178813934, 0, 0.19061600416898727)
+        }
+
+        over "link2" (
+            prepend apiSchemas = ["PhysicsFilteredPairsAPI"]
+        )
+        {
+            rel physics:filteredPairs = </S10_Piper/Links/link3>
+            quatd xformOp:orient = (-0.582459174132495, 0.5824640583045952, 0.40092076382929936, 0.40092327493270347)
+            double3 xformOp:translate = (0.04500000178813934, 0, 0.19061600416898727)
+        }
+
+        over "link3" (
+            prepend apiSchemas = ["PhysicsFilteredPairsAPI"]
+        )
+        {
+            rel physics:filteredPairs = </S10_Piper/Links/link4>
+            quatd xformOp:orient = (0.35685723018995885, -0.35685436558002714, 0.6104562227159323, 0.6104515371223362)
+            double3 xformOp:translate = (0.1467688649871957, 2.824936929648334e-7, 0.45685875727239517)
+        }
+
+        over "link4" (
+            prepend apiSchemas = ["PhysicsFilteredPairsAPI"]
+        )
+        {
+            rel physics:filteredPairs = </S10_Piper/Links/link5>
+            quatd xformOp:orient = (0.5046703091758051, 0.0000029614766993025905, 0.8633121561772878, -0.000004914194046409654)
+            double3 xformOp:translate = (0.3760521046709113, -0.0000016679952736319303, 0.35299318370632105)
+        }
+
+        over "link5" (
+            prepend apiSchemas = ["PhysicsFilteredPairsAPI"]
+        )
+        {
+            rel physics:filteredPairs = </S10_Piper/Links/link6>
+            quatd xformOp:orient = (0.4967915303253816, -0.4967899140036425, 0.5031914341782671, 0.5031861855325899)
+            double3 xformOp:translate = (0.3760521046709113, -0.0000016679952736319303, 0.35299318370632105)
+        }
+
+        over "link6" (
+            prepend apiSchemas = ["PhysicsFilteredPairsAPI"]
+        )
+        {
+            rel physics:filteredPairs = </S10_Piper/Links/gripper_base>
+            quatd xformOp:orient = (0.7025681769428496, 0.000002445797603638372, 0.7116164393238172, -0.000005031018144805208)
+            double3 xformOp:translate = (0.46704352320085823, -0.0000022951260447197814, 0.3517405038282394)
+        }
+
+        over "gripper_base" (
+            prepend apiSchemas = ["PhysicsFilteredPairsAPI"]
+        )
+        {
+            rel physics:filteredPairs = [
+                </S10_Piper/Links/link7>,
+                </S10_Piper/Links/link8>,
+            ]
+            quatd xformOp:orient = (0.7025681769428496, 0.000002445797603638372, 0.7116164393238172, -0.000005031018144805208)
+            double3 xformOp:translate = (0.46704352320085823, -0.0000022951260447197814, 0.3517405038282394)
+        }
+
+        over "fl_wheel"
+        {
+            quatd xformOp:orient = (0.9740143757557809, -0.03898136731074161, -0.2229279008387828, 0.00892187487445053)
+            double3 xformOp:translate = (0.22769999504089355, 0.15488985641421849, -0.33301692776150416)
+        }
+
+        over "fr_wheel"
+        {
+            quatd xformOp:orient = (0.9740143757557809, 0.03898136731074161, -0.2229279008387828, -0.008921874874450628)
+            double3 xformOp:translate = (0.22769999504089355, -0.1548898564142185, -0.33301692776150416)
+        }
+
+        over "hl_wheel"
+        {
+            quatd xformOp:orient = (0.9740143757557809, -0.0389813673107416, 0.2229279008387828, -0.008921874874450546)
+            double3 xformOp:translate = (-0.22769999504089355, 0.15488985641421849, -0.33301692776150416)
+        }
+
+        over "hr_wheel"
+        {
+            quatd xformOp:orient = (0.9740143757557809, 0.03898136731074161, 0.2229279008387828, 0.008921874874450644)
+            double3 xformOp:translate = (-0.22769999504089355, -0.15488985641421849, -0.33301692776150416)
+        }
+
+        over "link7"
+        {
+            quatd xformOp:orient = (-0.49678807143882536, -0.4967933728773699, -0.5031843192309798, 0.5031933004534883)
+            double3 xformOp:translate = (0.6028321952271167, -0.015003734195638406, 0.3500028752976764)
+        }
+
+        over "link8"
+        {
+            quatd xformOp:orient = (-0.5031843607247117, 0.5031932589987704, 0.49679176229950456, 0.49678968198988627)
+            double3 xformOp:translate = (0.6028325103232379, 0.014996265801477473, 0.35000265340160736)
+        }
+    }
+
+    over "Joints"
+    {
+        over "fl_hipx_joint" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+        )
+        {
+            float drive:angular:physics:damping = 0.017453292
+            float drive:angular:physics:maxForce = 50
+            float drive:angular:physics:stiffness = 1.0471976
+            float drive:angular:physics:targetPosition = 4.5836625
+            float drive:angular:physics:targetVelocity = 0
+            uniform token drive:angular:physics:type = "force"
+            bool physics:collisionEnabled = 0
+            float physxJoint:maxJointVelocity = 1475.9393
+            float state:angular:physics:position = 4.5836625
+            float state:angular:physics:velocity = 0
+        }
+
+        over "fl_hipy_joint" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+        )
+        {
+            float drive:angular:physics:damping = 0.017453292
+            float drive:angular:physics:maxForce = 50
+            float drive:angular:physics:stiffness = 1.0471976
+            float drive:angular:physics:targetPosition = -25.7831
+            float drive:angular:physics:targetVelocity = 0
+            uniform token drive:angular:physics:type = "force"
+            bool physics:collisionEnabled = 0
+            float physxJoint:maxJointVelocity = 1475.9393
+            float state:angular:physics:position = -25.7831
+            float state:angular:physics:velocity = 0
+        }
+
+        over "fl_knee_joint" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+        )
+        {
+            float drive:angular:physics:damping = 0.017453292
+            float drive:angular:physics:maxForce = 50
+            float drive:angular:physics:stiffness = 1.0471976
+            float drive:angular:physics:targetPosition = 51.5662
+            float drive:angular:physics:targetVelocity = 0
+            uniform token drive:angular:physics:type = "force"
+            bool physics:collisionEnabled = 0
+            float physxJoint:maxJointVelocity = 1475.9393
+            float state:angular:physics:position = 51.5662
+            float state:angular:physics:velocity = 0
+        }
+
+        over "fl_wheel_joint" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+        )
+        {
+            float drive:angular:physics:damping = 0.006981317
+            float drive:angular:physics:maxForce = 14
+            float drive:angular:physics:stiffness = 0
+            float drive:angular:physics:targetPosition = 0
+            float drive:angular:physics:targetVelocity = 0
+            uniform token drive:angular:physics:type = "force"
+            bool physics:collisionEnabled = 0
+            float physxJoint:maxJointVelocity = 3752.8735
+            float state:angular:physics:position = 0
+            float state:angular:physics:velocity = 0
+        }
+
+        over "fr_hipx_joint" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+        )
+        {
+            float drive:angular:physics:damping = 0.017453292
+            float drive:angular:physics:maxForce = 50
+            float drive:angular:physics:stiffness = 1.0471976
+            float drive:angular:physics:targetPosition = -4.5836625
+            float drive:angular:physics:targetVelocity = 0
+            uniform token drive:angular:physics:type = "force"
+            bool physics:collisionEnabled = 0
+            float physxJoint:maxJointVelocity = 1475.9393
+            float state:angular:physics:position = -4.5836625
+            float state:angular:physics:velocity = 0
+        }
+
+        over "fr_hipy_joint" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+        )
+        {
+            float drive:angular:physics:damping = 0.017453292
+            float drive:angular:physics:maxForce = 50
+            float drive:angular:physics:stiffness = 1.0471976
+            float drive:angular:physics:targetPosition = -25.7831
+            float drive:angular:physics:targetVelocity = 0
+            uniform token drive:angular:physics:type = "force"
+            bool physics:collisionEnabled = 0
+            float physxJoint:maxJointVelocity = 1475.9393
+            float state:angular:physics:position = -25.7831
+            float state:angular:physics:velocity = 0
+        }
+
+        over "fr_knee_joint" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+        )
+        {
+            float drive:angular:physics:damping = 0.017453292
+            float drive:angular:physics:maxForce = 50
+            float drive:angular:physics:stiffness = 1.0471976
+            float drive:angular:physics:targetPosition = 51.5662
+            float drive:angular:physics:targetVelocity = 0
+            uniform token drive:angular:physics:type = "force"
+            bool physics:collisionEnabled = 0
+            float physxJoint:maxJointVelocity = 1475.9393
+            float state:angular:physics:position = 51.5662
+            float state:angular:physics:velocity = 0
+        }
+
+        over "fr_wheel_joint" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+        )
+        {
+            float drive:angular:physics:damping = 0.006981317
+            float drive:angular:physics:maxForce = 14
+            float drive:angular:physics:stiffness = 0
+            float drive:angular:physics:targetPosition = 0
+            float drive:angular:physics:targetVelocity = 0
+            uniform token drive:angular:physics:type = "force"
+            bool physics:collisionEnabled = 0
+            float physxJoint:maxJointVelocity = 3752.8735
+            float state:angular:physics:position = 0
+            float state:angular:physics:velocity = 0
+        }
+
+        over "hl_hipx_joint" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+        )
+        {
+            float drive:angular:physics:damping = 0.017453292
+            float drive:angular:physics:maxForce = 50
+            float drive:angular:physics:stiffness = 1.0471976
+            float drive:angular:physics:targetPosition = 4.5836625
+            float drive:angular:physics:targetVelocity = 0
+            uniform token drive:angular:physics:type = "force"
+            bool physics:collisionEnabled = 0
+            float physxJoint:maxJointVelocity = 1475.9393
+            float state:angular:physics:position = 4.5836625
+            float state:angular:physics:velocity = 0
+        }
+
+        over "hl_hipy_joint" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+        )
+        {
+            float drive:angular:physics:damping = 0.017453292
+            float drive:angular:physics:maxForce = 50
+            float drive:angular:physics:stiffness = 1.0471976
+            float drive:angular:physics:targetPosition = 25.7831
+            float drive:angular:physics:targetVelocity = 0
+            uniform token drive:angular:physics:type = "force"
+            bool physics:collisionEnabled = 0
+            float physxJoint:maxJointVelocity = 1475.9393
+            float state:angular:physics:position = 25.7831
+            float state:angular:physics:velocity = 0
+        }
+
+        over "hl_knee_joint" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+        )
+        {
+            float drive:angular:physics:damping = 0.017453292
+            float drive:angular:physics:maxForce = 50
+            float drive:angular:physics:stiffness = 1.0471976
+            float drive:angular:physics:targetPosition = -51.5662
+            float drive:angular:physics:targetVelocity = 0
+            uniform token drive:angular:physics:type = "force"
+            bool physics:collisionEnabled = 0
+            float physxJoint:maxJointVelocity = 1475.9393
+            float state:angular:physics:position = -51.5662
+            float state:angular:physics:velocity = 0
+        }
+
+        over "hl_wheel_joint" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+        )
+        {
+            float drive:angular:physics:damping = 0.006981317
+            float drive:angular:physics:maxForce = 14
+            float drive:angular:physics:stiffness = 0
+            float drive:angular:physics:targetPosition = 0
+            float drive:angular:physics:targetVelocity = 0
+            uniform token drive:angular:physics:type = "force"
+            bool physics:collisionEnabled = 0
+            float physxJoint:maxJointVelocity = 3752.8735
+            float state:angular:physics:position = 0
+            float state:angular:physics:velocity = 0
+        }
+
+        over "hr_hipx_joint" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+        )
+        {
+            float drive:angular:physics:damping = 0.017453292
+            float drive:angular:physics:maxForce = 50
+            float drive:angular:physics:stiffness = 1.0471976
+            float drive:angular:physics:targetPosition = -4.5836625
+            float drive:angular:physics:targetVelocity = 0
+            uniform token drive:angular:physics:type = "force"
+            bool physics:collisionEnabled = 0
+            float physxJoint:maxJointVelocity = 1475.9393
+            float state:angular:physics:position = -4.5836625
+            float state:angular:physics:velocity = 0
+        }
+
+        over "hr_hipy_joint" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+        )
+        {
+            float drive:angular:physics:damping = 0.017453292
+            float drive:angular:physics:maxForce = 50
+            float drive:angular:physics:stiffness = 1.0471976
+            float drive:angular:physics:targetPosition = 25.7831
+            float drive:angular:physics:targetVelocity = 0
+            uniform token drive:angular:physics:type = "force"
+            bool physics:collisionEnabled = 0
+            float physxJoint:maxJointVelocity = 1475.9393
+            float state:angular:physics:position = 25.7831
+            float state:angular:physics:velocity = 0
+        }
+
+        over "hr_knee_joint" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+        )
+        {
+            float drive:angular:physics:damping = 0.017453292
+            float drive:angular:physics:maxForce = 50
+            float drive:angular:physics:stiffness = 1.0471976
+            float drive:angular:physics:targetPosition = -51.5662
+            float drive:angular:physics:targetVelocity = 0
+            uniform token drive:angular:physics:type = "force"
+            bool physics:collisionEnabled = 0
+            float physxJoint:maxJointVelocity = 1475.9393
+            float state:angular:physics:position = -51.5662
+            float state:angular:physics:velocity = 0
+        }
+
+        over "hr_wheel_joint" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+        )
+        {
+            float drive:angular:physics:damping = 0.006981317
+            float drive:angular:physics:maxForce = 14
+            float drive:angular:physics:stiffness = 0
+            float drive:angular:physics:targetPosition = 0
+            float drive:angular:physics:targetVelocity = 0
+            uniform token drive:angular:physics:type = "force"
+            bool physics:collisionEnabled = 0
+            float physxJoint:maxJointVelocity = 3752.8735
+            float state:angular:physics:position = 0
+            float state:angular:physics:velocity = 0
+        }
+
+        over "piper_mount_joint"
+        {
+            bool physics:collisionEnabled = 0
+        }
+
+        over "joint1" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+        )
+        {
+            float drive:angular:physics:damping = 0.10471976
+            float drive:angular:physics:maxForce = 100
+            float drive:angular:physics:stiffness = 0.87266463
+            float drive:angular:physics:targetPosition = 0
+            float drive:angular:physics:targetVelocity = 0
+            uniform token drive:angular:physics:type = "force"
+            bool physics:collisionEnabled = 0
+            float physxJoint:maxJointVelocity = 286.4789
+            float state:angular:physics:position = 0
+            float state:angular:physics:velocity = 0
+        }
+
+        over "joint2" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+        )
+        {
+            float drive:angular:physics:damping = 0.10471976
+            float drive:angular:physics:maxForce = 100
+            float drive:angular:physics:stiffness = 1.0471976
+            float drive:angular:physics:targetPosition = 103.1324
+            float drive:angular:physics:targetVelocity = 0
+            uniform token drive:angular:physics:type = "force"
+            bool physics:collisionEnabled = 0
+            float physxJoint:maxJointVelocity = 286.4789
+            float state:angular:physics:position = 103.1324
+            float state:angular:physics:velocity = 0
+        }
+
+        over "joint3" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+        )
+        {
+            float drive:angular:physics:damping = 0.13962634
+            float drive:angular:physics:maxForce = 100
+            float drive:angular:physics:stiffness = 1.3962634
+            float drive:angular:physics:targetPosition = -68.75494
+            float drive:angular:physics:targetVelocity = 0
+            uniform token drive:angular:physics:type = "force"
+            bool physics:collisionEnabled = 0
+            float physxJoint:maxJointVelocity = 286.4789
+            float state:angular:physics:position = -68.75494
+            float state:angular:physics:velocity = 0
+        }
+
+        over "joint4" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+        )
+        {
+            float drive:angular:physics:damping = 0.06981317
+            float drive:angular:physics:maxForce = 100
+            float drive:angular:physics:stiffness = 0.5235988
+            float drive:angular:physics:targetPosition = 0
+            float drive:angular:physics:targetVelocity = 0
+            uniform token drive:angular:physics:type = "force"
+            bool physics:collisionEnabled = 0
+            float physxJoint:maxJointVelocity = 286.4789
+            float state:angular:physics:position = 0
+            float state:angular:physics:velocity = 0
+        }
+
+        over "joint5" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+        )
+        {
+            float drive:angular:physics:damping = 0.06981317
+            float drive:angular:physics:maxForce = 100
+            float drive:angular:physics:stiffness = 0.5235988
+            float drive:angular:physics:targetPosition = -28.64789
+            float drive:angular:physics:targetVelocity = 0
+            uniform token drive:angular:physics:type = "force"
+            bool physics:collisionEnabled = 0
+            float physxJoint:maxJointVelocity = 286.4789
+            float state:angular:physics:position = -28.64789
+            float state:angular:physics:velocity = 0
+        }
+
+        over "joint6" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+        )
+        {
+            float drive:angular:physics:damping = 0.034906585
+            float drive:angular:physics:maxForce = 100
+            float drive:angular:physics:stiffness = 0.34906584
+            float drive:angular:physics:targetPosition = 0
+            float drive:angular:physics:targetVelocity = 0
+            uniform token drive:angular:physics:type = "force"
+            bool physics:collisionEnabled = 0
+            float physxJoint:maxJointVelocity = 171.88734
+            float state:angular:physics:position = 0
+            float state:angular:physics:velocity = 0
+        }
+
+        over "joint6_to_gripper_base"
+        {
+            bool physics:collisionEnabled = 0
+        }
+
+        over "joint7" (
+            prepend apiSchemas = ["PhysicsDriveAPI:linear", "PhysicsJointStateAPI:linear"]
+        )
+        {
+            float drive:linear:physics:damping = 12
+            float drive:linear:physics:maxForce = 10
+            float drive:linear:physics:stiffness = 350
+            float drive:linear:physics:targetPosition = 0.015
+            float drive:linear:physics:targetVelocity = 0
+            uniform token drive:linear:physics:type = "force"
+            bool physics:collisionEnabled = 0
+            float physxJoint:maxJointVelocity = 1
+            float state:linear:physics:position = 0.015
+            float state:linear:physics:velocity = 0
+        }
+
+        over "joint8" (
+            prepend apiSchemas = ["PhysicsDriveAPI:linear", "PhysicsJointStateAPI:linear"]
+        )
+        {
+            float drive:linear:physics:damping = 12
+            float drive:linear:physics:maxForce = 10
+            float drive:linear:physics:stiffness = 350
+            float drive:linear:physics:targetPosition = -0.015
+            float drive:linear:physics:targetVelocity = 0
+            uniform token drive:linear:physics:type = "force"
+            bool physics:collisionEnabled = 0
+            float physxJoint:maxJointVelocity = 1
+            float state:linear:physics:position = -0.015
+            float state:linear:physics:velocity = 0
+        }
+    }
+}

@@ -4,6 +4,7 @@
     metersPerUnit = 1
     upAxis = "Z"
     subLayers = [
+        @configuration/S10_Piper_dynamics.usda@,
         @configuration/S10_Piper_base.usd@,
         @configuration/S10_Piper_robot.usd@,
         @configuration/S10_Piper_physics.usd@,

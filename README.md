@@ -4,7 +4,9 @@ This repository contains 3D models for nine Deep Robotics robots: **Lite3**, **M
 
 High-resolution models are available on [Google Drive](https://drive.google.com/drive/folders/1EOELXUYSBPEJeD0rUIkJxnlLMDr6IHBV?usp=sharing) and are intended for use with modern simulators such as Isaac Lab and Isaac Sim. The low-resolution models bundled in this repository are provided for broad compatibility with older simulators.
 
-The S10 and S10_Piper models use the latest HipX (hip abduction/adduction) joint limits of ±32° (±0.55850536 rad). These limits apply to robots fitted with the ±32° mechanical stops; earlier hardware uses ±35°. Encoder zero offsets depend on the robot's calibration and are separate from joint travel limits.
+S10 hardware changed its HipX (hip abduction/adduction) mechanical stops around robot serial number **110**: earlier units use **±35°** (approximately **±0.6109 rad**), while units after the change use **±32°** (**±0.55850536 rad**). This serial-number boundary is approximate; confirm the stops actually installed on the robot, including any replacements.
+
+The S10 and S10_Piper models in this repository use the latest **±32°** limits. For robots with the earlier ±35° stops, use the corresponding limits. Encoder zero offsets depend on the robot's calibration and are separate from joint travel limits.
 
 ## Model Overview
 

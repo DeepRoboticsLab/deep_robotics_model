@@ -687,8 +687,8 @@ over Xform "S10_Piper"
             quatf physics:localRot0 = (0.707106781, 0, -0.707106781, 0)
             point3f physics:localPos1 = (0, 0, 0)
             quatf physics:localRot1 = (0.707106781, 0, -0.707106781, 0)
-            float physics:lowerLimit = -35.0019917
-            float physics:upperLimit = 35.0019917
+            float physics:lowerLimit = -32
+            float physics:upperLimit = 32
         }
         def PhysicsRevoluteJoint "fl_hipy_joint"
         {
@@ -733,8 +733,8 @@ over Xform "S10_Piper"
             quatf physics:localRot0 = (0.707106781, 0, -0.707106781, 0)
             point3f physics:localPos1 = (0, 0, 0)
             quatf physics:localRot1 = (0.707106781, 0, -0.707106781, 0)
-            float physics:lowerLimit = -35.0019917
-            float physics:upperLimit = 35.0019917
+            float physics:lowerLimit = -32
+            float physics:upperLimit = 32
         }
         def PhysicsRevoluteJoint "fr_hipy_joint"
         {
@@ -779,8 +779,8 @@ over Xform "S10_Piper"
             quatf physics:localRot0 = (0.707106781, 0, -0.707106781, 0)
             point3f physics:localPos1 = (0, 0, 0)
             quatf physics:localRot1 = (0.707106781, 0, -0.707106781, 0)
-            float physics:lowerLimit = -35.0019917
-            float physics:upperLimit = 35.0019917
+            float physics:lowerLimit = -32
+            float physics:upperLimit = 32
         }
         def PhysicsRevoluteJoint "hl_hipy_joint"
         {
@@ -825,8 +825,8 @@ over Xform "S10_Piper"
             quatf physics:localRot0 = (0.707106781, 0, -0.707106781, 0)
             point3f physics:localPos1 = (0, 0, 0)
             quatf physics:localRot1 = (0.707106781, 0, -0.707106781, 0)
-            float physics:lowerLimit = -35.0019917
-            float physics:upperLimit = 35.0019917
+            float physics:lowerLimit = -32
+            float physics:upperLimit = 32
         }
         def PhysicsRevoluteJoint "hr_hipy_joint"
         {

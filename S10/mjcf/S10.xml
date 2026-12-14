@@ -65,7 +65,7 @@
       <geom size="0.08 0.024 0.3" quat="0.707107 0 0.707107 0" type="box" class="collision"/>
       <body name="fl_hipx" pos="0.2277 0.0574 0">
         <inertial pos="-0.005034 0.023524 4.6e-05" quat="0.25609 0.665262 -0.228203 0.663151" mass="0.627405" diaginertia="0.000415056 0.000391723 0.000223221"/>
-        <joint name="fl_hipx_joint" pos="0 0 0" axis="-1 0 0" range="-0.6109 0.6109" actuatorfrcrange="-50 50"/>
+        <joint name="fl_hipx_joint" pos="0 0 0" axis="-1 0 0" range="-0.55850536 0.55850536" actuatorfrcrange="-50 50"/>
         <geom type="mesh" class="visual" mesh="fl_hipx"/>
         <geom size="0.04 0.05" pos="0 0.054 0" quat="0.707107 0.707107 0 0" type="cylinder" class="collision"/>
         <body name="fl_hipy" pos="0 0.0779 0">
@@ -91,7 +91,7 @@
       </body>
       <body name="fr_hipx" pos="0.2277 -0.0574 0">
         <inertial pos="-0.004831 -0.02349 0.000169" quat="-0.278522 0.675499 0.205833 0.650968" mass="0.626546" diaginertia="0.000415238 0.000395047 0.000218715"/>
-        <joint name="fr_hipx_joint" pos="0 0 0" axis="-1 0 0" range="-0.6109 0.6109" actuatorfrcrange="-50 50"/>
+        <joint name="fr_hipx_joint" pos="0 0 0" axis="-1 0 0" range="-0.55850536 0.55850536" actuatorfrcrange="-50 50"/>
         <geom type="mesh" class="visual" mesh="fr_hipx"/>
         <geom size="0.04 0.05" pos="0 -0.054 0" quat="0.707107 0.707107 0 0" type="cylinder" class="collision"/>
         <body name="fr_hipy" pos="0 -0.0779 0">
@@ -117,7 +117,7 @@
       </body>
       <body name="hl_hipx" pos="-0.2277 0.0574 0">
         <inertial pos="0.004831 0.02349 0.000169" quat="-0.205833 0.650968 0.278522 0.675499" mass="0.626546" diaginertia="0.000415238 0.000395047 0.000218715"/>
-        <joint name="hl_hipx_joint" pos="0 0 0" axis="-1 0 0" range="-0.6109 0.6109" actuatorfrcrange="-50 50"/>
+        <joint name="hl_hipx_joint" pos="0 0 0" axis="-1 0 0" range="-0.55850536 0.55850536" actuatorfrcrange="-50 50"/>
         <geom type="mesh" class="visual" mesh="hl_hipx"/>
         <geom size="0.04 0.05" pos="0 0.054 0" quat="0.707107 0.707107 0 0" type="cylinder" class="collision"/>
         <body name="hl_hipy" pos="0 0.0779 0">
@@ -143,7 +143,7 @@
       </body>
       <body name="hr_hipx" pos="-0.2277 -0.0574 0">
         <inertial pos="0.005034 -0.023524 4.6e-05" quat="0.228203 0.663151 -0.25609 0.665262" mass="0.627405" diaginertia="0.000415056 0.000391723 0.000223221"/>
-        <joint name="hr_hipx_joint" pos="0 0 0" axis="-1 0 0" range="-0.6109 0.6109" actuatorfrcrange="-50 50"/>
+        <joint name="hr_hipx_joint" pos="0 0 0" axis="-1 0 0" range="-0.55850536 0.55850536" actuatorfrcrange="-50 50"/>
         <geom type="mesh" class="visual" mesh="hr_hipx"/>
         <geom size="0.04 0.05" pos="0 -0.054 0" quat="0.707107 0.707107 0 0" type="cylinder" class="collision"/>
         <body name="hr_hipy" pos="0 -0.0779 0">

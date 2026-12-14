@@ -78,7 +78,7 @@
       <geom name="base_link_collision_2" class="collision" quat="0.70710678 0 0.70710678 0" type="box" size="0.08 0.024 0.3" />
       <site name="base_site" pos="0 0 0" size="0.005" rgba="1 0 0 1" />
       <body name="fl_hipx" pos="0.2277 0.0574 0">
-        <joint name="fl_hipx_joint" type="hinge" axis="-1 0 0" limited="true" range="-0.6109 0.6109" />
+        <joint name="fl_hipx_joint" type="hinge" axis="-1 0 0" limited="true" range="-0.55850536 0.55850536" />
         <inertial mass="0.627405" fullinertia="0.000293 0.000322 0.000415 8.3e-05 -1e-06 2e-06" pos="-0.005034 0.023524 4.6e-05" />
         <geom name="fl_hipx_visual_0" type="mesh" mesh="fl_hipx" class="visual" material="fl_hipx_mat" />
         <geom name="fl_hipx_collision_0" class="collision" pos="0 0.054 0" quat="0.70710678 0.70710678 0 0" type="cylinder" size="0.04 0.05" />
@@ -104,7 +104,7 @@
         </body>
       </body>
       <body name="fr_hipx" pos="0.2277 -0.0574 0">
-        <joint name="fr_hipx_joint" type="hinge" axis="-1 0 0" limited="true" range="-0.6109 0.6109" />
+        <joint name="fr_hipx_joint" type="hinge" axis="-1 0 0" limited="true" range="-0.55850536 0.55850536" />
         <inertial mass="0.626546" fullinertia="0.000292 0.000322 0.000415 -8.7e-05 1e-06 -2e-06" pos="-0.004831 -0.02349 0.000169" />
         <geom name="fr_hipx_visual_0" type="mesh" mesh="fr_hipx" class="visual" material="fr_hipx_mat" />
         <geom name="fr_hipx_collision_0" class="collision" pos="0 -0.054 0" quat="0.70710678 0.70710678 0 0" type="cylinder" size="0.04 0.05" />
@@ -130,7 +130,7 @@
         </body>
       </body>
       <body name="hl_hipx" pos="-0.2277 0.0574 0">
-        <joint name="hl_hipx_joint" type="hinge" axis="-1 0 0" limited="true" range="-0.6109 0.6109" />
+        <joint name="hl_hipx_joint" type="hinge" axis="-1 0 0" limited="true" range="-0.55850536 0.55850536" />
         <inertial mass="0.626546" fullinertia="0.000292 0.000322 0.000415 -8.7e-05 -1e-06 2e-06" pos="0.004831 0.02349 0.000169" />
         <geom name="hl_hipx_visual_0" type="mesh" mesh="hl_hipx" class="visual" material="hl_hipx_mat" />
         <geom name="hl_hipx_collision_0" class="collision" pos="0 0.054 0" quat="0.70710678 0.70710678 0 0" type="cylinder" size="0.04 0.05" />
@@ -156,7 +156,7 @@
         </body>
       </body>
       <body name="hr_hipx" pos="-0.2277 -0.0574 0">
-        <joint name="hr_hipx_joint" type="hinge" axis="-1 0 0" limited="true" range="-0.6109 0.6109" />
+        <joint name="hr_hipx_joint" type="hinge" axis="-1 0 0" limited="true" range="-0.55850536 0.55850536" />
         <inertial mass="0.627405" fullinertia="0.000293 0.000322 0.000415 8.3e-05 1e-06 -2e-06" pos="0.005034 -0.023524 4.6e-05" />
         <geom name="hr_hipx_visual_0" type="mesh" mesh="hr_hipx" class="visual" material="hr_hipx_mat" />
         <geom name="hr_hipx_collision_0" class="collision" pos="0 -0.054 0" quat="0.70710678 0.70710678 0 0" type="cylinder" size="0.04 0.05" />

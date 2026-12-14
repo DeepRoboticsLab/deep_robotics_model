@@ -64,7 +64,7 @@
     <parent link="base_link" />
     <child link="fl_hipx" />
     <axis xyz="-1 0 0" />
-    <limit lower="-0.6109" upper="0.6109" effort="50.00" velocity="25.76" />
+    <limit lower="-0.55850536" upper="0.55850536" effort="50.00" velocity="25.76" />
   </joint>
   <link name="fl_hipy">
     <inertial>
@@ -192,7 +192,7 @@
     <parent link="base_link" />
     <child link="fr_hipx" />
     <axis xyz="-1 0 0" />
-    <limit lower="-0.6109" upper="0.6109" effort="50.00" velocity="25.76" />
+    <limit lower="-0.55850536" upper="0.55850536" effort="50.00" velocity="25.76" />
   </joint>
   <link name="fr_hipy">
     <inertial>
@@ -320,7 +320,7 @@
     <parent link="base_link" />
     <child link="hl_hipx" />
     <axis xyz="-1 0 0" />
-    <limit lower="-0.6109" upper="0.6109" effort="50.00" velocity="25.76" />
+    <limit lower="-0.55850536" upper="0.55850536" effort="50.00" velocity="25.76" />
   </joint>
   <link name="hl_hipy">
     <inertial>
@@ -448,7 +448,7 @@
     <parent link="base_link" />
     <child link="hr_hipx" />
     <axis xyz="-1 0 0" />
-    <limit lower="-0.6109" upper="0.6109" effort="50.00" velocity="25.76" />
+    <limit lower="-0.55850536" upper="0.55850536" effort="50.00" velocity="25.76" />
   </joint>
   <link name="hr_hipy">
     <inertial>
